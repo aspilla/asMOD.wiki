@@ -5,4 +5,6 @@
 * 주시대상 > 마우스 대상 > 대상 순으로 시전 여부를 확인 합니다.
 * 옵션에서 AlwaysOnMouse 옵션을 끄면 주시 대상 및 대상의 경우 마우시 옆이 아닌 케릭 위에 표시 됩니다.
 
+https://www.youtube.com/watch?v=3dmOZdxDrY0
+
 ![](https://upload3.inven.co.kr/upload/2024/12/18/bbs/i1447155354.jpg?MW=800)
