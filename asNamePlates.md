@@ -10,7 +10,7 @@
 * 쿨다운 횟수를 표시합니다 (WoW 기본 쿨다운 표시가 활성화된 경우).
 * 설정에서 정의된 목록의 특정 디버프만 표시하도록 필터링할 수 있습니다.
 * 디버프 위치 변경은 아래와 같습니다.
-https://www.youtube.com/watch?v=ebttCrIsHLU
+![](https://www.youtube.com/watch?v=ebttCrIsHLU)
 
 
 # 이름표 색상 변경 기능
@@ -27,6 +27,7 @@ https://www.youtube.com/watch?v=ebttCrIsHLU
 
 * 마무리일격류 기술(전사, 사냥꾼 등)에 대한 이름표 색상을 변경합니다.
 * 주요 신화+ 일반 몬스터를 강조 표시합니다 (asAutoMarker 사용 시).
+![](https://media.forgecdn.net/attachments/1044/946/i14139120614.jpg)
 * 퀘스트 몬스터를 강조 표시합니다.
 * 무형 어픽스 몬스터의 색상을 변경합니다.
 
